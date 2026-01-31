@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
+	<title>rectangle-quarter-long-alternates</title>
+	<defs>
+		<image  width="480" height="480" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAeAAAAHgAQMAAABHGizWAAAAAXNSR0IB2cksfwAAAAZQTFRFiACIiACIcyzwhAAAAAJ0Uk5T/wDltzBKAAAAhElEQVR4nO3ZwQkAMAwCwGb/odsNJNBPAudXzgWsE3NjWzAMwzAMwzAMwzAMwzAMwzAMwzAMww38sw3DMAzDMAzDMAzDMAzDMAzDMAzDMNzBsZ17p8IwDMMwDMMwDMMwDMMwDMMwDMMwvAgvvVNhGIZhGIZhGIZhGIZhGIZhGIZhGN6DH0Jk4QDTC93GAAAAAElFTkSuQmCC"/>
+	</defs>
+	<style>
+	</style>
+	<use  href="#img1" x="0" y="0"/>
+</svg>
